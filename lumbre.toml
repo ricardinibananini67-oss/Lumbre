@@ -1,0 +1,17 @@
+provider = "lmstudio:freefall-vision"
+decider = "local"
+dry_run = true
+stt = "off"
+stt_language = "es"
+stt_early = "off"
+confirmations = true
+gate_profile = "main"
+read_back = true
+reasoning_effort = "none"
+heartbeat_s = 1.0
+change_threshold = 1.0
+app_response_timeout_s = 3.0
+max_tokens = 700
+max_seconds = 180
+[base_urls]
+lmstudio = "http://127.0.0.1:1234/v1"
